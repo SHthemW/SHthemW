@@ -34,36 +34,25 @@
 - MCP、Codex 与 AI 辅助的软件开发工作流
 - Windows 桌面工具、数据处理与重复任务自动化
 - 风光摄影、延时摄影工具链
-- [个人博客](https://www.shenhanwen.top/)
 
-## 精选项目
+<p align="center">
+  <a href="https://www.shenhanwen.top/">
+    <img src="https://github.com/SHthemW.png?size=160" width="96" alt="HanWen's Blog">
+  </a>
+</p>
+<p align="center">
+  <strong><a href="https://www.shenhanwen.top/">HanWen's Blog</a></strong><br>
+  <sub>记录开发实践、效率工具、技术心得。</sub>
+</p>
 
-### ⚙️ [Unity Autorun MCP](https://github.com/SHthemW/Unity-Autorun-MCP)
 
-连接 Unity 编辑器、HTTP Bridge 与 MCP 的 UI 自动化工具，支持 AI 客户端检查和驱动界面流程。
+<p align="center">
+  <a href="https://github.com/hanwenphotograph">
+    <img src="https://github.com/hanwenphotograph.png?size=160" width="96" alt="Hanwen Photograph">
+  </a>
+</p>
 
-`C#` · `.NET 8` · `Unity` · `MCP`
-
-### ⭐ [Unity QuickAccess](https://github.com/SHthemW/Unity-Favorites-Tool)
-
-在 Unity 编辑器中集中访问收藏资源与最近编辑资源的轻量工具。
-
-`C#` · `Unity Editor`
-
-### 🪟 [Window Title Renamer](https://github.com/SHthemW/Window-Title-Renamer)
-
-支持模糊搜索、持续锁定和系统托盘运行的 Windows 窗口标题工具。
-
-`C#` · `.NET` · `Windows`
-
-### 🎙️ [so-vits-svc-cu128](https://github.com/SHthemW/so-vits-svc-cu128)
-
-为 so-vits-svc 增加 Gradio WebUI，并维护 CUDA 12.8、PyTorch 2.6+ 与 Windows 中文环境兼容性。
-
-`Python` · `PyTorch` · `Gradio`
-
-### 📷 [Hanwen Photograph](https://github.com/hanwenphotograph)
-
-面向真实摄影流程的开源工具集，覆盖拍摄控制、延时自动化、图像处理与本地视觉分析。
-
-`Python` · `Go` · `C#` · `Bash`
+<p align="center">
+  <strong><a href="https://github.com/hanwenphotograph">Hanwen Photograph</a></strong><br>
+  <sub>面向真实摄影流程的开源工具集，覆盖拍摄控制、延时自动化、图像处理与本地视觉分析。</sub>
+</p>
