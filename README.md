@@ -1,8 +1,31 @@
 <h1 align="center">HanWen</h1>
 
 <p align="center">
-  游戏客户端开发工程师 · 工具开发者 · 风光摄影与星空爱好者<br>
-  <sub>Game client developer, toolmaker, landscape and astrophotography enthusiast.</sub>
+  游戏开发 · 效率工程 · .NET 开发<br>
+  <sub>Game Development · Productivity Engineering · .NET Development</sub>
+</p>
+
+## GitHub 统计
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SHthemW&amp;theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SHthemW&amp;theme=github">
+    <img width="700" alt="GitHub contribution overview" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SHthemW&amp;theme=github">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SHthemW&amp;theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SHthemW&amp;theme=github">
+    <img width="340" alt="GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SHthemW&amp;theme=github">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SHthemW&amp;theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SHthemW&amp;theme=github">
+    <img width="340" alt="Repositories per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SHthemW&amp;theme=github">
+  </picture>
 </p>
 
 ## 关注方向
@@ -12,6 +35,7 @@
 - Windows 桌面工具、数据处理与重复任务自动化
 - 软件渲染、程序化内容生成与图形技术
 - 风光摄影、延时摄影工具链
+- [个人博客](https://www.shenhanwen.top/)
 
 ## 精选项目
 
@@ -44,13 +68,3 @@
 面向真实摄影流程的开源工具集，覆盖拍摄控制、延时自动化、图像处理与本地视觉分析。
 
 `Python` · `Go` · `C#` · `Bash`
-
-## 技术与工具
-
-`C#` · `.NET` · `Unity` · `Python` · `C++` · `Git` · `MCP` · `Codex`
-
-## 找到我
-
-- [个人博客](https://www.shenhanwen.top/)
-- [摄影工具集](https://github.com/hanwenphotograph)
-- [更多开源项目](https://github.com/SHthemW?tab=repositories)
