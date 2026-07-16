@@ -1,11 +1,4 @@
-<h1 align="center">HanWen</h1>
-
-<p align="center">
-  游戏开发 · 效率工程 · .NET 开发<br>
-  <sub>Game Development · Productivity Engineering · .NET Development</sub>
-</p>
-
-## GitHub 统计
+## Github统计
 
 <p align="center">
   <picture>
@@ -14,7 +7,6 @@
     <img width="700" alt="GitHub contribution overview" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SHthemW&amp;theme=github">
   </picture>
 </p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SHthemW&amp;theme=github_dark">
@@ -37,22 +29,9 @@
 
 <p align="center">
   <a href="https://www.shenhanwen.top/">
-    <img src="https://github.com/SHthemW.png?size=160" width="96" alt="HanWen's Blog">
+    <img src="./assets/blog-card.svg" width="340" alt="HanWen's Blog：记录开发实践、效率工具与技术心得">
   </a>
-</p>
-<p align="center">
-  <strong><a href="https://www.shenhanwen.top/">HanWen's Blog</a></strong><br>
-  <sub>记录开发实践、效率工具、技术心得。</sub>
-</p>
-
-
-<p align="center">
   <a href="https://github.com/hanwenphotograph">
-    <img src="https://github.com/hanwenphotograph.png?size=160" width="96" alt="Hanwen Photograph">
+    <img src="./assets/photography-card.svg" width="340" alt="Hanwen Photograph：面向真实摄影流程的开源工具集">
   </a>
-</p>
-
-<p align="center">
-  <strong><a href="https://github.com/hanwenphotograph">Hanwen Photograph</a></strong><br>
-  <sub>面向真实摄影流程的开源工具集，覆盖拍摄控制、延时自动化、图像处理与本地视觉分析。</sub>
 </p>
